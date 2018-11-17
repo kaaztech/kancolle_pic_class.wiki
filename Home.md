@@ -1,7 +1,8 @@
-Welcome to the kancolle_pic_class wiki!
+****Welcome to the kancolle_pic_class wiki!
 
 <software directory structure>
 </br>
-/Users/<hogehoge>/cron               -- execute module
+/Users/<<hogehoge>>/cron               -- execute module
 </br>
-/Users/<hogehoge>/kancolle_pic_class -- source code
+</br>
+/Users/<<hogehoge>>/kancolle_pic_class -- source code
