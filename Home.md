@@ -1,4 +1,4 @@
-****Welcome to the kancolle_pic_class wiki!
+Welcome to the kancolle_pic_class wiki!
 
 <software directory structure>
 </br>
