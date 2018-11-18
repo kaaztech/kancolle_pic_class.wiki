@@ -1,8 +1,20 @@
 Welcome to the kancolle_pic_class wiki!
 
-software directory structure
-</br>
+[function]
+
+xxxxxxxxx
+
+[software directory structure]
+
 /Users/(hogeuser)/cron               -- execute module
-</br>
-</br>
 /Users/(hogeuser)/kancolle_pic_class -- source code
+
+[source code list]
+
+onedrawthema.py
+onedrawthema.sh
+onedrawthema.plist  (for Mac)
+
+shiplist.py
+shiplist.sh
+shiplist.plist      (for Mac)
