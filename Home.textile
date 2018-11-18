@@ -22,3 +22,8 @@ onedrawthema.plist  (for Mac)
 shiplist.py
 shiplist.sh
 shiplist.plist      (for Mac)
+
+[use software]
+
+python
+Django
