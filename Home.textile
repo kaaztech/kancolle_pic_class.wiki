@@ -2,7 +2,11 @@ Welcome to the kancolle_pic_class wiki!
 
 [function]
 
-xxxxxxxxx
+fleet collection game (kancolle) picture classification
+
+1)
+2)
+3)
 
 [software directory structure]
 
